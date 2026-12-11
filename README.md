@@ -32,7 +32,6 @@ Defaults on everything I ship: RLS on every table with policies per verb, securi
 
 | Repo | What it is |
 |---|---|
-| [vibe-coders-security-checklist](https://github.com/themusashimaru/vibe-coders-security-checklist) | A no-shame security checklist for AI-assisted web apps, plus a zero-dependency scanner (`npx github:themusashimaru/vibe-coders-security-checklist`) that flags leaked keys, exposed service-role references, open RLS policies, and more. Exit 1 on criticals, so it drops into CI |
 | [supabase-rls-patterns](https://github.com/themusashimaru/supabase-rls-patterns) | Row Level Security that survives production: tenant isolation, role gates, security-definer RPCs, storage policies, the gotchas, and a five-query pre-deploy RLS audit |
 | [nextjs-stripe-webhook-kit](https://github.com/themusashimaru/nextjs-stripe-webhook-kit) | Stripe webhooks done properly: raw-body signature verification, race-safe idempotency, typed routing, tests for tampering and duplicate delivery |
 | [ledgerkit](https://github.com/themusashimaru/ledgerkit) | Double-entry ledger engine in strict TypeScript: balanced-by-construction entries, bigint money, idempotent posting, invariant-fuzzed |
